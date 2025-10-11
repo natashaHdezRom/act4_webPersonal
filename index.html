@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Web Personal</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link href='https://fonts.googleapis.com/css?family=Cedarville Cursive' rel='stylesheet'>
+        <meta charset="UTF-8">
+        <style>
+            body{
+                background-image: url(img.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-attachment: fixed;
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                line-height: 1.6;
+            }
+            h2, h2, h3{
+                color: black;
+            }
+            header{
+                background-color: rgb(75, 75, 75);
+                padding: 10px;
+                color: white;
+                text-align: center;
+                font-family: 'Cedarville Cursive';
+                font-size: 22px;
+                font-weight: bold;
+                font-style: italic;
+            }
+            header h1{
+                color: rgb(255, 255, 255);
+            }
+            nav ul{
+                list-style: none;
+                padding: 0;
+            }
+            nav ul li{
+                display: inline;
+                padding: 0 5px;
+            }
+            nav ul li a{
+                color:white;
+                text-decoration: none;
+                font-weight: bold;
+                font-family: Arial, sans-serif;
+                font-size: 15px;
+            }
+            nav ul li a:hover{
+                color: rgb(184, 153, 173);
+            }
+            /* CONTENIDO */
+            main{
+                padding: 20px;
+            }
+            section, article, aside{
+                background-color: rgba(255, 255, 255, 0.363);
+                padding: 15px;
+                margin-bottom: 20px;
+                border-radius: 10px;
+                box-shadow: 0 0 5px rgba(0,0,0,0.1);
+                border-left: 4px solid ;
+            }
+            footer{
+                background-color: rgb(0, 0, 0);
+                text-align: center;
+                color: white;
+                padding: 10px;
+            }
+            /* CLASES */
+            .fab{
+                color: white;
+                font-size: 1.6em;
+            }
+            .fab:hover{
+                color: rgb(184, 153, 173);
+            }
+            .famPhoto{
+                width: 320px;
+                height: 200px;
+                border-radius: 15px;
+            }
+            .centroFam {
+                width: 1200px;
+                height: 200px;
+                border: 2px;
+                display: flex;
+                justify-content: center;
+            }
+            .topPhoto{
+                width: 220px;
+                height: 290px;
+                border-radius: 15px;
+            }
+            .centroTop{
+                width: 1200px;
+                height: 320px;
+                border: 2px;
+                display: flex;
+                justify-content: center;
+            }
+            .kenaiPhoto{
+                width: 250px;
+                height: 260px;
+                border-radius: 15px;
+            }
+            .centroKenai{
+                width: 1200px;
+                height: 300px;
+                border: 2px;
+                display: flex;
+                justify-content: center;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Personal web ^._.^</h1>
+            <nav>
+                <ul>  <!--li*3>a -->
+                    <li><a href="#intro">Introducción</a> </li>
+                    <li><a href="#bio">Biografía</a></li>
+                    <li><a href="#about">Acerca de mí</a></li>
+                    
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h2 id="intro">Introducción</h2>
+                <p>Hola, soy Nat y, a continuación, presento el primer desarrollo de una página web realizado en 
+                    Visual Studio Code. En la asignatura de Aplicaciones Web estamos aprendiendo a crear sitios utilizando HTML y CSS. 
+                    Este trabajo corresponde a la tarea número 4, la cual consiste en diseñar una página web con información personal sobre mí.
+                </p>
+            </section>
+            <article>
+                <h2 id="bio">Biografía</h2>
+                <p>Mi nombre completo es Natalia Shaiel Hernández Rómulo, actualmente estoy cursando la Licenciatura en la Ingeniería
+                    de Tecnologías de la Información e Innovación Digital, en el área de Entornos Virtuales y Negocios Digitales y 
+                    pertenezco al grupo LEVN402 en el turno matutino.
+                </p>
+                <p>Estoy estudiando la carrera de Tecnologías de la Información porque me apasiona el diseño gráfico, 
+                    la creación de contenido digital y las animaciones en 2D y 3D. Sin embargo, lo que más me motiva es el interés 
+                    por la tecnología y su papel fundamental en mi futuro.
+                </p>
+                <br>
+                <p>Tengo 19 años y nací el 26 de enero de 2006. Formo parte de una familia numerosa y soy la menor de tres hermanos. 
+                    Mi padre, Omar, tiene 51 años; mi madre, Moramay, tiene 54 años. Mi hermano mayor, Levi, tiene 24 años, 
+                    mientras que mis hermanas mayores son Zuri, de 23 años, y Hannah, de 22 años.
+                </p>
+                <div class="centroFam">
+                    <img src="imgFam.jpg" class="famPhoto" alt="">
+                </div>
+                <br>
+                <br>
+                <p>Tengo un buen nivel de inglés y no se me dificulta usarlo; además, me gusta mucho hablarlo. Lo aprendí desde pequeña
+                     y lo he practicado por bastante tiempo, por lo que también se me facilita aprender otros idiomas. Aun así, 
+                     mi pronunciación no es la mejor y a veces me cuesta un poco entender en lo auditivo, aunque puedo mantener 
+                     sin problema una conversación sencilla.
+                </p>
+            </article>
+            <aside>
+                <h3 id="about">Acerca de mí</h3>
+                <p>Me gusta mucho ir a conciertos, y suelo considerarlo como un hobbie; el año pasado y el año presente 
+                    fui a 12 concierto en total. A continuación, mostraré una tabla de los últimos conciertos a los que asistí y sus respectivas fechas:</p>
+                <table border="1">
+                    <caption>Conciertos 2025</caption>
+                    <thead>
+                        <tr>
+                            <th>Artista</th>
+                            <th>Fecha</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Def Leppard</td>
+                            <td>18 de enero</td>
+                        </tr>
+                        <tr>
+                            <td>Sam Smith</td>
+                            <td>25 de enero</td>
+                        </tr>
+                        <tr>
+                            <td>Caifanes</td>
+                            <td>2 de febrero</td>
+                        </tr>
+                        <tr>
+                            <td>Balu Brigada</td>
+                            <td rowspan="2">22 de febrero</td>
+                        </tr>
+                        <tr>
+                            <td>Twenty One Pilots</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br>
+                <p>Me fascina mucho la música, es parte de mí, sinceramente no podría vivir sin ella.
+                    A continuación mostraré mi Top 3 de artistas favoritos:</p>
+                <ol type="1">
+                    <li>Twenty One Pilots</li>
+                    <li>IVE</li>
+                    <li>Depeche Mode</li>
+                </ol>
+                <p>Sin embargo, Twenty One Pilots es mi banda favorita: los conozco desde el 2015 con su canción "Stressed Out",
+                    pero fue en 2018, con el lanzamiento de su álbum "Trench", cuando captaron por completo mi atención y me convertí 
+                    en una gran admiradora de su música. Este año tuve la oportunidad de asistir a uno de sus conciertos junto con mi hermano, 
+                    ya que a ambos nos apasiona la banda.
+                </p>
+                <div class="centroTop">
+                    <img src="imgTop.jpg" class="topPhoto" alt="">
+                </div>
+                <br>
+                <p>Tengo una mascota muy especial llamada Kenai. Es un Rough Collie de 3 años y lo considero parte fundamental de mi vida. 
+                    Nació el 5 de mayo de 2022 y llegó a nuestra casa el 8 de septiembre del mismo año, cuando apenas tenía cuatro meses de edad.
+                     Al principio le costó un poco adaptarse, ya que estaba muy acostumbrado a convivir con su madre y sus hermanos.
+                      Sin embargo, hoy en día es un perro muy feliz con nosotros: es juguetón, dócil y cariñoso.
+                       Aunque no siempre obedece, sabe saludar, dar la patita y ora por sus alimentos. 
+                       Además, disfruta mucho ir al parque, donde suele encontrarse con su "novia", Gala ♡.
+                </p>
+                <div class="centroKenai">
+                    <img src="imgKenai.jpg" class="kenaiPhoto" alt="">
+                </div>
+            </aside>
+        </main>
+        <footer>
+            <p>&copy; 2025.09.21 | Contacto 87033@alumnos.utleon.edu.mx <p>
+                <nav>
+                    <a href="https://www.instagram.com/natgeowildp3/?next=%2F" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+        </footer>
+    </body>
+</html>
